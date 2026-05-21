@@ -4,12 +4,21 @@
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <title>Salon Cristina | Coafură și Hairstyling</title>
-    <link rel="stylesheet" href="style.css" />
+    <link rel="icon" href="favicon.ico" type="image/x-icon">
+     <link rel="preconnect" href="https://fonts.googleapis.com">
+     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+     <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@600;700&family=Poppins:wght@400;500;600;700&display=swap" rel="stylesheet">
+     <link rel="stylesheet" href="style.css" />
 </head>
 <body>
 
      <header class="navbar">
         <div class="logo">Salon Cristina</div>
+        <button class="menu-toggle" id="mobile-menu">
+            <span class="bar"></span>
+            <span class="bar"></span>
+            <span class="bar"></span>
+        </button>
         <nav>
             <ul class="nav-links">
                 <li><a href="#about">Despre Noi</a></li>
@@ -22,27 +31,38 @@
         <a class="nav-btn" href="#contact">Programare</a>
     </header>
 
-    <section id="home" class="hero">
-        <div class="hero-content">
+<section id="home" class="hero">
+
+    <div class="hero-content">
+
         <span class="tag">Salon profesional de hairstyling</span>
 
         <h1>Stil, culoare și îngrijire profesională pentru părul tău</h1>
 
-    <p>
-        Servicii profesionale de coafură, tuns, vopsit și tratamente pentru toate tipurile de păr.
-        La Salon Cristina, fiecare client primește atenție, răbdare și rezultate de calitate.
-   </p>
+        <p>
+            Servicii profesionale de coafură, tuns, vopsit și tratamente pentru toate tipurile de păr.
+            La Salon Cristina, fiecare client primește atenție, răbdare și rezultate de calitate.
+        </p>
 
+        <div class="hero-buttons">
+            <a href="#services" class="btn">Vezi Serviciile Noastre</a>
+            <a href="#contact" class="btn">Programează-te Acum</a>
+        </div>
 
-   <div class="hero-buttons">
-    <a href="#services" class="btn">Vezi Serviciile Noastre</a>
-    <a href="#contact" class="btn">Programează-te Acum</a>
- </div>
- </div>
+        <div class="social-links">
+            <a href="https://www.tiktok.com/@salon.cristina1"
+               target="_blank"
+               class="social-btn">
+               TikTok
+            </a>
+        </div>
 
-  <div class="hero-image">
-    <img src="images/hero.jpg" alt="Coafură profesională la Salon Cristina" />
-</div>
+    </div>
+
+    <div class="hero-image">
+        <img src="images/hero.jpg" alt="Coafură profesională la Salon Cristina">
+    </div>
+
 </section>
 
 <section id="services" class="section">
@@ -52,20 +72,22 @@
 
     <div class="cards">
         <div class="card">
-            <img src="images/service1.jpg" alt="Tuns și Coafură" />
-            <h3>Tuns și Styling</h3>
-            <p>Tunsori pentru femei și bărbați, coafat, aranjat și styling adaptat formei feței și stilului tău.</p>
-        </div>
+    <img src="images/service1.jpg" alt="Tuns și coafură" />
+    <h3>Tuns și Styling</h3>
+    <p>Tunsori pentru femei și bărbați, coafat, aranjat și styling adaptat formei feței și stilului tău.</p>
+</div>
 
-        <div class="card">
-            <h3> Vopsit Profesional</h3>
-            <p>Adaugă culoare și strălucire părului tău cu vopsiri profesionale, balayage, ombre și tehnici de colorare personalizate.</p>
-        </div>
+<div class="card">
+    <img src="images/service2.jpg" alt="Vopsit profesional" />
+    <h3>Vopsit Profesional</h3>
+    <p>Adaugă culoare și strălucire părului tău cu vopsiri profesionale, balayage, ombre și tehnici de colorare personalizate.</p>
+</div>
 
-        <div class="card">
-         <h3>Tratamente Keratină</h3>
-         <p>Tratamente pentru netezire, hidratare și disciplinarea firului de păr, ideale pentru un aspect sănătos.</p>
-        </div>
+<div class="card">
+    <img src="images/service3.jpg" alt="Tratamente cu keratină" />
+    <h3>Tratamente Keratină</h3>
+    <p>Tratamente pentru netezire, hidratare și disciplinarea firului de păr, ideale pentru un aspect sănătos.</p>
+</div>
     </div>
 </section>
 
@@ -111,7 +133,14 @@
 </section>     
 
 <footer class="footer">
-    <p>&copy; 2026 Salon Cristina. Toate drepturile rezervate.</p>
+    <h3>Salon Cristina</h3>
+    <p>Coafura și îngrijire premium</p>
+
+    <div class="footer-links">
+     <a href="https://www.tiktok.com/@salon.cristina1">TikTok</a>
+     <a href="https://wa.me/40749698473">WhatsApp</a>
+    </div>
+    <p>&copy; 2024 Salon Cristina. Toate drepturile rezervate.</p>
 </footer>
 
 <script src="script.js"></script>
